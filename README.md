@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # 🏆 AI Investment Estimations - Gold Assistant
 
 ## Project contribution
@@ -65,3 +61,7 @@ Run the demo test script first:
 ```bash
 python demo_test.py
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
